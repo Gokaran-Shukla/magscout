@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "magscout"
+version = "0.1.0"
+description = "End-to-end ab-initio + ML + NLP pipeline for discovering altermagnets"
+authors = [{ name = "Gokaran Shukla", email = "gokaran.shukla@gmail.com" }]
+license = { text = "MIT" }
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.22", "spglib>=2.0", "pyyaml"]
+
+[project.optional-dependencies]
+mlip = ["pymatgen", "chgnet"]
+mace = ["pymatgen", "mace-torch", "ase"]
+dev = ["pytest"]
+
+[project.scripts]
+magscout = "magscout.cli:main"
+
+[tool.setuptools]
+packages = ["magscout"]
+
+[tool.pytest.ini_options]
+filterwarnings = ["ignore::DeprecationWarning:spglib"]

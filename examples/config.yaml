@@ -1,0 +1,6 @@
+# magscout screen -c examples/config.yaml -o run
+prototypes: [rutile, NiAs, corundum]
+metals: [Ti, V, Cr, Mn, Fe, Co, Ni, Cu, Mo, Ru, Rh, Os, Ir]
+anions: [O, F, Cl, S, Se, Te, N, P, As, Sb, Bi]
+charge_balance: true
+# magnetic_elements: [Mn, Fe]   # restrict which species carry moments
