@@ -105,3 +105,9 @@ The default `examples/config.yaml` (3 prototypes × 13 metals × 11 anions) yiel
 4. LLM agent wrapping the CLI for unattended campaigns on Ibex/Shaheen.
 
 MIT licence. Gokaran Shukla.
+
+## Author
+
+**Gokaran Shukla** — computational condensed matter physicist
+
+[GitHub](https://github.com/Gokaran-Shukla) · [Website](https://gokaran-shukla.github.io) · [Google Scholar](https://scholar.google.com/citations?user=ChR9ktYAAAAJ) · [ORCID](https://orcid.org/0000-0001-9332-3332)
