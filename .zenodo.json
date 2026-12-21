@@ -1,0 +1,19 @@
+{
+  "title": "magscout",
+  "upload_type": "software",
+  "description": "An end-to-end pipeline that combines ab-initio calculations, machine learning and natural-language processing to discover new altermagnets across a large chemical space.",
+  "creators": [
+    {
+      "name": "Shukla, Gokaran",
+      "orcid": "0000-0001-9332-3332",
+    }
+  ],
+  "license": "mit",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Gokaran-Shukla/magscout",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

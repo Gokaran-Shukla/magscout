@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: software
+title: "magscout"
+abstract: "An end-to-end pipeline that combines ab-initio calculations, machine learning and natural-language processing to discover new altermagnets across a large chemical space."
+authors:
+  - family-names: Shukla
+    given-names: Gokaran
+    orcid: "https://orcid.org/0000-0001-9332-3332"
+repository-code: "https://github.com/Gokaran-Shukla/magscout"
+license: MIT
